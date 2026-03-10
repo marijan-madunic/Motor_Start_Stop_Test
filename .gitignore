@@ -1,0 +1,23 @@
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.bak
+*.cache
+
+# Siemens build / compiled files
+*.ap*
+*.compiled
+
+# Simulation files
+PLCSIM*
+
+# Backup files
+*_Backup*
+
+# Folders
+/Logs
+/Temp
+/Backup
+/Cache
